@@ -20,6 +20,11 @@ public class CounterOfTrainings implements Comparable<CounterOfTrainings> {
 
     @Override
     public int compareTo(CounterOfTrainings other) {
-        return other.count - this.count;
+        if (this.count > other.count) {
+            return -1;
+        } else if (this.count < other.count) {
+            return 1;
+        }
+        return 0;
     }
 }
